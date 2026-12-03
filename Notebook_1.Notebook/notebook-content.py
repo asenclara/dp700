@@ -24,29 +24,7 @@
 
 # CELL ********************
 
-print('This is a test')
-
-# METADATA ********************
-
-# META {
-# META   "language": "python",
-# META   "language_group": "synapse_pyspark"
-# META }
-
-# CELL ********************
-
-print('hello')
-
-# METADATA ********************
-
-# META {
-# META   "language": "python",
-# META   "language_group": "synapse_pyspark"
-# META }
-
-# CELL ********************
-
-print('hello from DP700 class')
+print('Lets get started with DP700')
 
 # METADATA ********************
 
